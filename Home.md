@@ -6,4 +6,4 @@ This wiki will cover the Prerequisites and Using the template as well as describ
 
 * Prerequisites
 * Using the template
-* Changing the template
+* Customizing the template
