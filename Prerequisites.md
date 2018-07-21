@@ -1,6 +1,8 @@
 # Prerequisites
 Only Windows has been tested.  Since the only custom items are paths and COM ports, it _should_ work on any OS.
 
+All items should be installed with default settings unless otherwise noted.
+
 ## Software to be installed
 * [VSCode](https://code.visualstudio.com/)
 * c++ extension
