@@ -5,8 +5,8 @@ All items should be installed with default settings unless otherwise noted.
 
 ## Software to be installed
 * [VSCode](https://code.visualstudio.com/)
-* c++ extension
-* debug extension
+* [C/C++ VSCode Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
+* [Native Debug VSCode Extension](https://marketplace.visualstudio.com/items?itemName=webfreak.debug)
 * [STM32CubeMX](https://www.st.com/en/development-tools/stm32cubemx.html)
 * [GNU ARM Toolchain](https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads)
 * [MSYS2](https://www.msys2.org/) - for make.exe
